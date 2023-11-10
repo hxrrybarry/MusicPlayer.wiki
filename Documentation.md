@@ -87,9 +87,14 @@ Works by generating a placeholder playlist to retrieve random indexes, delete th
 * Efficiently written
 * Has error checking where an error is likely to made
 ***
-### Weaknesses:
+### Weaknesses / Wannabe Improvements:
 * Some places do not have error checking where an error could potentially arrise
 * Does not actually play music
 * Can be "finicky" in some places
 * Somewhat buggy
 * Upon playlist shuffle, it does work but there is no real way to validate it (due to it not actually playing music)
+* Complex code can induce clutter
+
+## Overall personal idea:
+
+I think overall I did well with the project in terms of how it is written and executed. However in regards to the weaknesses I do believe a lot of them could have been ironed out if I would have managed my time more efficiently.
