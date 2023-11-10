@@ -60,3 +60,11 @@ Simply retrieves all the detected playlist folders within the playlistDirectoryP
 
 Displays all the detected playlists with their corresponding ID for user selection.
 ***
+* String GetAllSongs() =>:
+
+Displays every single song by having a nested for loop go through every playlist with every song in it. It splits the song with the delimeter '-' to acquire the artist name and the song name. After that, it will generate a random number to get the amount of views.
+***
+* String AddSong(String songPath) =>:
+
+Attempts to move the file at songPath to the current selected playlist. It generates a boolean corresponding to whether or not that operation was a success, and returns a String informing the user of whether or not it was a success.
+***
