@@ -13,7 +13,7 @@ The program is a console-based application that mimics spotify-like features in 
 * Error checking
 
 ## **Methods And Classes:**
-### _Classes_:
+## _Classes_:
 ### **Main.java:**
 ### _Methods:_
 String GetInput(String prompt) =>:
