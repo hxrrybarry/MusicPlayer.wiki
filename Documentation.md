@@ -14,7 +14,7 @@ The program is a console-based application that mimics spotify-like features in 
 
 ## **Methods And Classes:**
 ### _Classes_:
-_Main.java:_\n
-_Methods:_
+### _Main.java:_
+### _Methods:_
 String GetInput(String prompt) =>:
 Prompts the user with the 'prompt' variable and returns what a user-given input. Returns a String.
