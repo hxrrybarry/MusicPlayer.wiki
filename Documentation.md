@@ -35,3 +35,19 @@ Similarly to the AddSongChoice() method, it checks to see if there is a playlist
 * void main(String[] args) =>:
 
 The entry method for the program. It simply prompts user with a menu, asks for a choice and then links to the previously mentioned methods.
+***
+***
+### **SongPlayer.java:**
+### Properties:
+* File currentPlaylist =>:
+
+Holds the currently selected playlist as determined by the user.
+***
+* String playlistDirectoryPath =>:
+
+(Constant) Holds the irectory holding all the playlists.
+***
+* Map<String, File> playlists =>:
+
+(Constant) Holds the ID corresponding to the playlist file.
+***
