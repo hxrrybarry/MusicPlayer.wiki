@@ -31,3 +31,7 @@ Initially checks to see if the user has selected a playlist and if not will retu
 * String DeleteSongChoice(SongPlayer musicPlayer) =>:
 
 Similarly to the AddSongChoice() method, it checks to see if there is a playlist currently selected and will then delete the song (given the user inputted name) from said selected playlist.
+***
+* void main(String[] args) =>:
+
+The entry method for the program. It simply prompts user with a menu, asks for a choice and then links to the previously mentioned methods.
