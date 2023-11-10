@@ -51,3 +51,12 @@ Holds the currently selected playlist as determined by the user.
 
 (Constant) Holds the ID corresponding to the playlist file.
 ***
+### Methods:
+* Map<String, File> GetPlaylists() =>:
+
+Simply retrieves all the detected playlist folders within the playlistDirectoryPath directory. This is used to return the playlists to the SongPlayer.playlists property.
+***
+* void PrintPlaylists() =>:
+
+Displays all the detected playlists with their corresponding ID for user selection.
+***
