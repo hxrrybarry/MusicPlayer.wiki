@@ -77,7 +77,7 @@ Works similarly to the AddSong() method, however it takes in a song name and att
 Works by generating a placeholder playlist to retrieve random indexes, delete them and add them to another array. Since you cannot "remove" an item in an array, we have to replace the item with null and then check if the random index selected is null so we do not choose it again by accident. Eventually, we end up with a shuffled playlist.
 ***
 
-# Evaluation
+## Evaluation
 
 ### Strengths:
 * Well written
