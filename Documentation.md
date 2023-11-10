@@ -16,11 +16,18 @@ The program is a console-based application that mimics spotify-like features in 
 ## _Classes_:
 ### **Main.java:**
 ### _Methods:_
-String GetInput(String prompt) =>:
+* String GetInput(String prompt) =>: 
 
 Prompts the user with the 'prompt' variable and returns what a user-given input. Returns a String.
-
-
-String PickPlaylistChoice(SongPlayer musicPlayer) =>:
+***
+* String PickPlaylistChoice(SongPlayer musicPlayer) =>:
 
 Displays ever playlist with an ID for the user to choose from and prompts them to select one using the GetInput() method. Has some error checking for determining whether or not that playlist ID exists or not. Eventually, it will update the musicPlayer.currentPlaylist property with the user chosen one and return a String informing the user that the playlist selection was success.
+***
+* String AddSongChoice(SongPlayer musicPlayer) =>:
+
+Initially checks to see if the user has selected a playlist and if not will return a String informing the user of such. If the user has selected a playlist, it will prompt user asking for a filepath corresponding to a song and move that file to the currently selected playlist directory.
+***
+* String DeleteSongChoice(SongPlayer musicPlayer) =>:
+
+Similarly to the AddSongChoice() method, it checks to see if there is a playlist currently selected and will then delete the song (given the user inputted name) from said selected playlist.
