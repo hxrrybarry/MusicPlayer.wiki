@@ -84,3 +84,12 @@ Works by generating a placeholder playlist to retrieve random indexes, delete th
 * Well commented
 * Nice looking menu system
 * User friendly
+* Efficiently written
+* Has error checking where an error is likely to made
+***
+### Weaknesses:
+* Some places do not have error checking where an error could potentially arrise
+* Does not actually play music
+* Can be "finicky" in some places
+* Somewhat buggy
+* Upon playlist shuffle, it does work but there is no real way to validate it (due to it not actually playing music)
