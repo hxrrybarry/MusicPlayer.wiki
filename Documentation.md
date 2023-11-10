@@ -68,3 +68,11 @@ Displays every single song by having a nested for loop go through every playlist
 
 Attempts to move the file at songPath to the current selected playlist. It generates a boolean corresponding to whether or not that operation was a success, and returns a String informing the user of whether or not it was a success.
 ***
+* String RemoveSong(String songName) =>:
+
+Works similarly to the AddSong() method, however it takes in a song name and attempts to find it in the selected playlist. Also returns a boolean to inform the user of its success.
+***
+* File[] ShuffleCurrentPlaylist() =>:
+
+Works by generating a placeholder playlist to retrieve random indexes, delete them and add them to another array. Since you cannot "remove" an item in an array, we have to replace the item with null and then check if the random index selected is null so we do not choose it again by accident. Eventually, we end up with a shuffled playlist.
+***
